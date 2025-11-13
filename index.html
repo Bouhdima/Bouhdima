@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Belgacem Bouhdima — ICT Educator & Developer</title>
     <meta name="description"
-        content="Belgacem Bouhdima — ICT Educator & Software Developer specializing in web applications, digital pedagogy, robotics, and AI.">
+        content="Belgacem Bouhdima — ICT Educator, Software Developer, and EdTech Innovator specializing in web applications, digital pedagogy, robotics, and AI integration.">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -128,14 +128,16 @@
         }
 
         .skills-grid,
-        .projects-grid {
+        .projects-grid,
+        .awards-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 20px;
         }
 
         .skill,
-        .project {
+        .project,
+        .award {
             background: rgba(255, 255, 255, 0.05);
             border-radius: 12px;
             padding: 16px;
@@ -143,7 +145,8 @@
         }
 
         .skill:hover,
-        .project:hover {
+        .project:hover,
+        .award:hover {
             transform: translateY(-4px);
             box-shadow: 0 0 15px rgba(94, 234, 212, 0.2);
         }
@@ -160,6 +163,30 @@
             font-weight: 600;
         }
 
+        .project-icon {
+            font-size: 40px;
+            text-align: center;
+            display: block;
+            margin-bottom: 10px;
+            animation: pulse 2s ease-in-out infinite alternate;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 10px rgba(94, 234, 212, 0.4);
+        }
+
+        @keyframes pulse {
+            from {
+                transform: scale(1);
+                opacity: 0.8;
+            }
+
+            to {
+                transform: scale(1.1);
+                opacity: 1;
+            }
+        }
+
         footer {
             text-align: center;
             padding: 40px;
@@ -169,7 +196,6 @@
             margin-top: 60px;
         }
 
-        /* Reveal Animation */
         .reveal {
             opacity: 0;
             transform: translateY(30px);
@@ -190,6 +216,26 @@
                 font-size: 30px;
             }
         }
+
+        .trophy {
+            font-size: 40px;
+            color: var(--accent1);
+            text-shadow: 0 0 10px var(--accent2);
+            animation: glow 2s ease-in-out infinite alternate;
+            display: block;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px var(--accent2), 0 0 20px var(--accent1);
+            }
+
+            to {
+                text-shadow: 0 0 20px var(--accent2), 0 0 40px var(--accent1);
+            }
+        }
     </style>
 </head>
 
@@ -201,19 +247,20 @@
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#awards">Awards</a>
             <a href="#experience">Experience</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <main>
-        <!-- Hero Section -->
+        <!-- Hero -->
         <section class="hero reveal">
             <h2>Empowering Learning Through Technology & Code</h2>
             <p>ICT Educator • Software Developer • EdTech Innovator — blending 20+ years of teaching with hands-on
                 development to create smarter learning ecosystems.</p>
             <div>
-                <a href="BELGACEM_BOUHDIMA_CV.pdf" class="btn" target="_blank">Download CV</a>
+                <a href="/BELGACEM_BOUHDIMA_CV.pdf" class="btn" target="_blank">Download CV</a>
                 <a href="#contact" class="btn">Contact Me</a>
             </div>
         </section>
@@ -222,11 +269,12 @@
         <section id="about" class="reveal">
             <h3 class="section-title">About Me</h3>
             <div class="card">
-                <p>I'm a multilingual ICT educator and software developer specializing in educational technology, web
+                <p>I’m a multilingual ICT educator and software developer specializing in educational technology, web
                     development, and digital transformation. My mission is to empower teachers and students through
                     creative, tech-driven learning experiences.</p>
-                <p style="margin-top:10px;">I’ve led initiatives integrating AI tools, robotics, and coding into
-                    classrooms, representing Oman schools in national competitions and the NASA SpaceApps Challenge.</p>
+                <p style="margin-top:10px;">I’ve represented Oman in NASA Space Apps Challenges (2023, 2024, 2025),
+                    winning <strong>1st Prize in Storytelling (2025)</strong> for an inspiring project merging education
+                    and innovation.</p>
             </div>
         </section>
 
@@ -244,33 +292,62 @@
             </div>
         </section>
 
-        <!-- Projects -->
+        <!-- Projects with Icons -->
         <section id="projects" class="reveal">
             <h3 class="section-title">Projects & Innovation</h3>
             <div class="projects-grid">
                 <div class="project">
-                    <img src="https://via.placeholder.com/400x200?text=AI+Dashboard" alt="AI Dashboard">
-                    <h4>AI-Powered Learning Dashboard</h4>
-                    <p>Interactive platform using AI for personalized learning analytics and content recommendation.</p>
-                    <a href="https://example.com/project1" target="_blank">View Project →</a>
+                    <div class="project-icon">🚀</div>
+                    <h4>NASA Space Apps Oman 2025 — First Prize (Storytelling)</h4>
+                    <p>Led a student team to victory with a storytelling project showcasing the human side of space
+                        exploration. Also participated in NASA Space Apps 2023 & 2024.</p>
+                    <a href="https://example.com/nasa2025" target="_blank">View Details →</a>
                 </div>
                 <div class="project">
-                    <img src="https://via.placeholder.com/400x200?text=Robotics+Hub" alt="Robotics Hub">
+                    <div class="project-icon">🤖</div>
                     <h4>Robotics Training Hub</h4>
-                    <p>Developed LEGO Spike Prime training modules, achieving 1st place at FLL Oman 2022.</p>
+                    <p>Developed LEGO Spike Prime training programs, winning recognition at FLL Oman 2022 for innovation
+                        in educational robotics.</p>
                     <a href="https://example.com/project2" target="_blank">View Project →</a>
                 </div>
                 <div class="project">
-                    <img src="https://via.placeholder.com/400x200?text=Web+App" alt="Web App">
-                    <h4>Freelance Web Portfolio</h4>
-                    <p>Created responsive websites and desktop apps for diverse clients using React and Bootstrap.</p>
-                    <a href="https://example.com/project3" target="_blank">View Project →</a>
+                    <div class="project-icon">💡</div>
+                    <h4>AI-Powered Learning Dashboard</h4>
+                    <p>Built an interactive dashboard integrating AI for personalized learning insights and content
+                        recommendations in digital classrooms.</p>
+                    <a href="https://example.com/project1" target="_blank">View Project →</a>
                 </div>
                 <div class="project">
-                    <img src="https://via.placeholder.com/400x200?text=Space+Apps" alt="NASA SpaceApps">
-                    <h4>NASA SpaceApps Challenge</h4>
-                    <p>Led students to design a data visualization prototype for global education solutions.</p>
-                    <a href="https://example.com/project4" target="_blank">View Project →</a>
+                    <div class="project-icon">🌐</div>
+                    <h4>Freelance Web Portfolio</h4>
+                    <p>Created responsive websites and desktop applications for clients using React, Bootstrap, and
+                        modern UX/UI principles.</p>
+                    <a href="https://example.com/project3" target="_blank">View Project →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awards -->
+        <section id="awards" class="reveal">
+            <h3 class="section-title">Awards & Recognition</h3>
+            <div class="awards-grid">
+                <div class="award">
+                    <div class="trophy">🏆</div>
+                    <h4>NASA Space Apps Oman 2025 — <span style="color:var(--accent1)">1st Prize</span></h4>
+                    <p>Won the Storytelling category for an outstanding narrative-driven tech project. Also represented
+                        Oman in NASA Space Apps 2023 & 2024.</p>
+                </div>
+                <div class="award">
+                    <div class="trophy">🤖</div>
+                    <h4>FLL Oman 2022 — Robotics Competition</h4>
+                    <p>Led a student team to 1st place using LEGO Spike Prime and innovative classroom robotics
+                        programs.</p>
+                </div>
+                <div class="award">
+                    <div class="trophy">🎓</div>
+                    <h4>Innovation in Digital Pedagogy</h4>
+                    <p>Recognized for leading digital transformation initiatives and AI-integrated curriculum design
+                        within Oman’s education sector.</p>
                 </div>
             </div>
         </section>
@@ -280,17 +357,18 @@
             <h3 class="section-title">Professional Experience</h3>
             <div class="card">
                 <h4>ICT Teacher — ATL Takween Private School (Oman, 2023–Present)</h4>
-                <p>Teach ICT under the Cambridge curriculum, lead project-based learning, manage robotics programs, and
-                    represent school in tech competitions.</p>
+                <p>Teach ICT aligned with Cambridge curriculum, lead robotics programs, and mentor students in NASA
+                    competitions.</p>
             </div>
             <div class="card">
                 <h4>Freelance Web & Software Developer (Remote, 2021–Present)</h4>
-                <p>Develop responsive web and desktop apps, specializing in UI design and client-focused solutions.</p>
+                <p>Develop responsive web and desktop apps focusing on usability, accessibility, and client
+                    satisfaction.</p>
             </div>
             <div class="card">
                 <h4>ICT Teacher — Ministry of Education (Oman, 2009–2023)</h4>
-                <p>Led digital transformation initiatives, created multimedia resources, and supported teacher training
-                    programs.</p>
+                <p>Directed digital transformation initiatives, developed interactive learning content, and trained
+                    educators in modern technologies.</p>
             </div>
         </section>
 
@@ -298,7 +376,8 @@
         <section id="contact" class="reveal">
             <h3 class="section-title">Get In Touch</h3>
             <div class="card" style="text-align:center;">
-                <p>Let’s collaborate on innovative education and technology projects.</p>
+                <p>Let’s collaborate on innovative education and technology projects, or explore how to bring digital
+                    transformation to your institution.</p>
                 <p><strong>Email:</strong> <a href="mailto:bouhdimabster@gmail.com"
                         style="color:var(--accent1)">bouhdimabster@gmail.com</a></p>
                 <p><strong>Phone:</strong> +968 9883 8597</p>
@@ -310,11 +389,10 @@
     </main>
 
     <footer>
-        © 2025 Belgacem Bouhdima — Built with HTML, CSS & JavaScript
+        © 2025 Belgacem Bouhdima — Built with Passion for Education & Code
     </footer>
 
     <script>
-        // Reveal animation on scroll
         const observer = new IntersectionObserver(entries => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -323,7 +401,6 @@
                 }
             });
         }, { threshold: 0.2 });
-
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     </script>
 
