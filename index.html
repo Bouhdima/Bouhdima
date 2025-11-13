@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Belgacem Bouhdima — ICT Educator & Developer</title>
+    <meta name="description"
+        content="Belgacem Bouhdima — ICT Educator & Software Developer specializing in web applications, digital pedagogy, robotics, and AI.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --card: rgba(20, 20, 30, 0.8);
+            --text: #e4e9ef;
+            --muted: #9ca3af;
+            --accent1: #5eead4;
+            --accent2: #a855f7;
+            --shadow: 0 0 20px rgba(94, 234, 212, 0.1);
+            --radius: 16px;
+            --max-w: 1100px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top left, #1a1a2e 0%, #0a0a0f 70%);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+            background: rgba(10, 10, 20, 0.6);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        header h1 {
+            font-size: 20px;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent1);
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            color: #000;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 18px rgba(94, 234, 212, 0.4);
+        }
+
+        main {
+            max-width: var(--max-w);
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--muted);
+            max-width: 700px;
+            margin: 10px auto 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 26px;
+            font-weight: 700;
+            margin: 50px 0 25px;
+            background: linear-gradient(90deg, var(--accent1), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius);
+            padding: 20px;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+        }
+
+        .skills-grid,
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill,
+        .project {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .skill:hover,
+        .project:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 15px rgba(94, 234, 212, 0.2);
+        }
+
+        .project img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .project a {
+            color: var(--accent1);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--muted);
+            font-size: 14px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 60px;
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.9s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media(max-width:600px) {
+            header {
+                flex-direction: column;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Belgacem Bouhdima</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero reveal">
+            <h2>Empowering Learning Through Technology & Code</h2>
+            <p>ICT Educator • Software Developer • EdTech Innovator — blending 20+ years of teaching with hands-on
+                development to create smarter learning ecosystems.</p>
+            <div>
+                <a href="BELGACEM_BOUHDIMA_CV.pdf" class="btn" target="_blank">Download CV</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="reveal">
+            <h3 class="section-title">About Me</h3>
+            <div class="card">
+                <p>I'm a multilingual ICT educator and software developer specializing in educational technology, web
+                    development, and digital transformation. My mission is to empower teachers and students through
+                    creative, tech-driven learning experiences.</p>
+                <p style="margin-top:10px;">I’ve led initiatives integrating AI tools, robotics, and coding into
+                    classrooms, representing Oman schools in national competitions and the NASA SpaceApps Challenge.</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="reveal">
+            <h3 class="section-title">Skills & Expertise</h3>
+            <div class="skills-grid">
+                <div class="skill"><strong>Educational Technology</strong><br>Digital pedagogy, curriculum design,
+                    e-learning systems</div>
+                <div class="skill"><strong>Web Development</strong><br>HTML, CSS, JavaScript, React, UX/UI</div>
+                <div class="skill"><strong>Programming</strong><br>C, C#, VB.NET, Python</div>
+                <div class="skill"><strong>Databases</strong><br>Oracle, MySQL, MongoDB</div>
+                <div class="skill"><strong>AI & Robotics</strong><br>LEGO EV3, Spike Prime, AI tools integration</div>
+                <div class="skill"><strong>Tools</strong><br>Git, VS Code, Microsoft Teams, Scratch</div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="reveal">
+            <h3 class="section-title">Projects & Innovation</h3>
+            <div class="projects-grid">
+                <div class="project">
+                    <img src="https://via.placeholder.com/400x200?text=AI+Dashboard" alt="AI Dashboard">
+                    <h4>AI-Powered Learning Dashboard</h4>
+                    <p>Interactive platform using AI for personalized learning analytics and content recommendation.</p>
+                    <a href="https://example.com/project1" target="_blank">View Project →</a>
+                </div>
+                <div class="project">
+                    <img src="https://via.placeholder.com/400x200?text=Robotics+Hub" alt="Robotics Hub">
+                    <h4>Robotics Training Hub</h4>
+                    <p>Developed LEGO Spike Prime training modules, achieving 1st place at FLL Oman 2022.</p>
+                    <a href="https://example.com/project2" target="_blank">View Project →</a>
+                </div>
+                <div class="project">
+                    <img src="https://via.placeholder.com/400x200?text=Web+App" alt="Web App">
+                    <h4>Freelance Web Portfolio</h4>
+                    <p>Created responsive websites and desktop apps for diverse clients using React and Bootstrap.</p>
+                    <a href="https://example.com/project3" target="_blank">View Project →</a>
+                </div>
+                <div class="project">
+                    <img src="https://via.placeholder.com/400x200?text=Space+Apps" alt="NASA SpaceApps">
+                    <h4>NASA SpaceApps Challenge</h4>
+                    <p>Led students to design a data visualization prototype for global education solutions.</p>
+                    <a href="https://example.com/project4" target="_blank">View Project →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="reveal">
+            <h3 class="section-title">Professional Experience</h3>
+            <div class="card">
+                <h4>ICT Teacher — ATL Takween Private School (Oman, 2023–Present)</h4>
+                <p>Teach ICT under the Cambridge curriculum, lead project-based learning, manage robotics programs, and
+                    represent school in tech competitions.</p>
+            </div>
+            <div class="card">
+                <h4>Freelance Web & Software Developer (Remote, 2021–Present)</h4>
+                <p>Develop responsive web and desktop apps, specializing in UI design and client-focused solutions.</p>
+            </div>
+            <div class="card">
+                <h4>ICT Teacher — Ministry of Education (Oman, 2009–2023)</h4>
+                <p>Led digital transformation initiatives, created multimedia resources, and supported teacher training
+                    programs.</p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="reveal">
+            <h3 class="section-title">Get In Touch</h3>
+            <div class="card" style="text-align:center;">
+                <p>Let’s collaborate on innovative education and technology projects.</p>
+                <p><strong>Email:</strong> <a href="mailto:bouhdimabster@gmail.com"
+                        style="color:var(--accent1)">bouhdimabster@gmail.com</a></p>
+                <p><strong>Phone:</strong> +968 9883 8597</p>
+                <p><a href="https://linkedin.com/in/bouhdima-belgacem-95509258" target="_blank"
+                        style="color:var(--accent1)">LinkedIn</a> | <a href="https://github.com/Bouhdima"
+                        target="_blank" style="color:var(--accent1)">GitHub</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 Belgacem Bouhdima — Built with HTML, CSS & JavaScript
+    </footer>
+
+    <script>
+        // Reveal animation on scroll
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
